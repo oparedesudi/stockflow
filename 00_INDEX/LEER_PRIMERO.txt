@@ -1,0 +1,17 @@
+STOCKFLOW — VERSIÓN 0.1.0
+
+Este paquete está preparado para:
+1. Extraerse en el equipo.
+2. Revisarse localmente.
+3. Abrirse en NetBeans y en el navegador.
+4. Inicializarse como repositorio Git.
+5. Subirse a GitHub.
+
+Incluye documentación, backend mínimo, frontend inicial, colección de Postman
+y script SQL preliminar.
+
+Documento principal:
+README.md
+
+Pasos para GitHub:
+SUBIR_A_GITHUB.md

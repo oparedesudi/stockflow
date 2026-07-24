@@ -1,0 +1,18 @@
+StockFlow_v0.1_Estructura_Inicial_2026-07-24
+│
+├── 00_INDEX
+├── 01_Documentacion
+├── 02_Base_Datos
+├── 03_API_Backend
+│   └── StockFlowAPI
+├── 04_Frontend_Web
+│   └── StockFlowWeb
+├── 05_Postman
+├── 06_Evidencias
+├── 07_Recursos
+├── .gitignore
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── LICENSE
+├── README.md
+└── SUBIR_A_GITHUB.md
